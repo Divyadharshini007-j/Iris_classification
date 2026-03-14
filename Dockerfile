@@ -13,6 +13,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 # Copy the application code
 COPY app.py .
 COPY model.joblib .
+COPY templates templates
 
 # Command to run the uvicorn server
 # Railway injects the PORT environment variable
